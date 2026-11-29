@@ -27,7 +27,7 @@
 | カニカマ | HTML | ![](assets/swatches/html.svg) `#e34c26` | `kanikama.htm` | 本物のカニではない。HTML もプログラミング言語ではない |
 | きゅうり | Makefile | ![](assets/swatches/makefile.svg) `#427819` | `kyuri.mk` | 地味だが、ないと締まらない |
 | かんぴょう | Java | ![](assets/swatches/java.svg) `#b07219` | `kanpyo.java` | 茶色くて、細長くて、どこにでも入っている |
-| 椎茸煮 | Assembly | ![](assets/swatches/assembly.svg) `#6e4c13` | `shiitake.nasm` | まずい。正直外そうか迷った |
+| 椎茸煮 | Assembly | ![](assets/swatches/assembly.svg) `#6e4c13` | `shiitake.nasm` | まずい。langlistにノリが出なかったので外した |
 | 桜でんぶ | Pact | ![](assets/swatches/pact.svg) `#f7a8b8` | `denbu.pact` | 誰も知らない言語だが、色だけは完璧 |
 | 海苔 | Slim | ![](assets/swatches/slim.svg) `#2b2b2b` | `nori.slim` | Crystal は暗すぎて闇に溶けた。Talon は明るすぎた |
 
