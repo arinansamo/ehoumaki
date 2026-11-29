@@ -1,0 +1,30 @@
+{
+  "name": "ehoumaki",
+  "version": "0.1.0",
+  "description": "ingredients/ の言語比率を GitHub と同じ色でターミナルに描く(恵方巻の下ごしらえ)",
+  "type": "module",
+  "bin": {
+    "ehoumaki": "./ehoumaki.mjs"
+  },
+  "files": [
+    "ehoumaki.mjs",
+    "colors.json",
+    "LICENSE",
+    "README.md",
+    "ingredients"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "linguist",
+    "languages",
+    "cli",
+    "恵方巻"
+  ],
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}
