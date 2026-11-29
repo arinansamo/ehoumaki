@@ -11,7 +11,8 @@
     "colors.json",
     "LICENSE",
     "README.md",
-    "ingredients"
+    "ingredients",
+    "THIRD_PARTY_NOTICES.md"
   ],
   "engines": {
     "node": ">=18"

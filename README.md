@@ -56,4 +56,4 @@ A. Ruby を JavaScript に変換する言語です。この恵方巻では、た
 
 ## ライセンス
 
-MIT。`colors.json` は github-linguist/linguist(Copyright (c) 2017 GitHub, Inc., MIT License)由来です。
+MIT。`colors.json` は github-linguist/linguist 由来です(MIT License、詳細は `THIRD_PARTY_NOTICES.md`)。
